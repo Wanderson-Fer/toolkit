@@ -1,0 +1,12 @@
+[project]
+name = "toolkit"
+version = "0.1.0"
+description = "A set of Python utilities for miscellaneous uses"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.30.1"
+]
