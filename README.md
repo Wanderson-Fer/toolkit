@@ -4,7 +4,7 @@ A set of **Python** utilities for miscellaneous uses. Used to improve my **Devel
 
 ## Content
 
-- [Playlist Generator](./modules/playlist_generator.md)
+- [Playlist Generator](./docs/playlist_generator.md)
 
 ## Author
 
